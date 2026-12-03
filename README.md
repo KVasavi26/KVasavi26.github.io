@@ -1,3 +1,3 @@
 # Kontham Vasavi — Portfolio
 
-Personal software engineering portfolio, featuring IssueFlow and KnowLens.
+Personal software engineering portfolio featuring IssueFlow and KnowLens.
